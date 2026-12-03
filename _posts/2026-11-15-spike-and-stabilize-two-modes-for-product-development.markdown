@@ -12,11 +12,9 @@ summary: "We can spend weeks building something nobody needs. This post explores
 
 Have you ever spent weeks designing a clean architecture, writing comprehensive documentation, and polishing every little detail, only to find out that nobody really needed what you have planned or built?
 
-**Building the right things** and **building them the right way** are two different questions. We tend to work hard on the second one before we have an answer to the first.
+**Building the right things** and **building them the right way** are two different matters. For some reason we tend to be too focused on the second one, before having answered the first.
 
-What if we could learn that earlier?
-
-What I am sharing in this post comes from my past work experience. Nowadays I am still exploring, and this post is here to help me better organize my ideas, and to see how we can push them even further.
+What I am sharing in this post comes from my past work experiences. Nowadays I am still exploring, and this post is here to help me better organize my ideas, and to see how we can push them even further.
 
 ## Incomplete doesn't mean broken
 
@@ -55,7 +53,7 @@ This reminds me of Kent Beck's _[Fast/Slow in 3X: Explore/Expand/Extract](https:
 
 The two models are not the same, but they share a principle: **the practices we adopt should be connected to the outcome, and to the shortest path to get feedback and learn quickly.** Keep the focus on what matters now, on the immediate feedback, and not on a possible future we cannot predict.
 
-## Don't stabilize assumptions
+## Don't "stabilize" assumptions
 
 Imagine having an idea for a new digital product.
 
@@ -69,22 +67,26 @@ This doesn't mean releasing broken software! A small product can still be reliab
 
 ## AI-augmented product development
 
-We talk a lot about **AI-augmented engineering**: how AI helps us write, test, review, and maintain software. I think it is just as interesting to look at **AI-augmented product development**.
+We talk a lot about **AI-augmented engineering**. I think we should invest more in **AI-augmented product development**.
 
-In _[Continuous Discovery Habits](https://www.goodreads.com/en/book/show/58046715-continuous-discovery-habits)_, Teresa Torres describes product discovery as a continuous process of exploring opportunities, identifying assumptions, and running experiments to learn what creates value for customers. AI today can support this process too.
+In her book _[Continuous Discovery Habits](https://www.goodreads.com/en/book/show/58046715-continuous-discovery-habits)_, Teresa Torres describes product discovery as a habit: something the team does continuously as part of its regular workflow.
 
-We have a great opportunity to reduce not only the cost of building software, but also the cost of learning, through cheap, small and continuous releases.
+The team invests time in exploring their Opportunity Solution Tree: a space where opportunities - customer needs, pain points and desires - are mapped out, along with potential solutions and the assumptions behind them. The next challenge is evaluating those assumptions and understanding how best to test them.
 
-AI doesn't replace the need to talk with customers, interview them, sit with them, or watch how they use the product. **AI amplifies the feedback loop.**
+AI today should support this process too.
+
+I believe we have a great opportunity to reduce not only the cost of building software, but also the cost of continuous discovery.
+
+I'm not saying AI should replace the need to talk with customers, interview them, sit with them, or watch how they use the product. I'm saying that, just as AI can amplify engineering practices, it can also **amplify the product feedback loop**.
 
 ## `/spike` and `/stabilize`
 
-I find it useful to make the two modes explicit, for example as two phases in an [agentic workflow]({% post_url 2026-10-15-agentic-workflows-the-workflow-was-already-there %}):
+I find it useful to make the two modes - or two hats - explicit, for example as two phases in an [agentic workflow]({% post_url 2026-10-15-agentic-workflows-the-workflow-was-already-there %}):
 
 - **`/spike`**: optimize for discovery, experimentation, and learning. Explore the opportunities, challenge the assumptions, and build just enough to validate an idea.
 - **`/stabilize`**: optimize for reliability and long-term maintainability.
 
-They don't have to happen one after the other. A product might have a stable core, while new capabilities are explored through spikes around it.
+It can agentic, but it doesn't have to. Try with AI turned off first, enable AI later.
 
 ## Wrapping up
 
@@ -94,11 +96,11 @@ I think it is worth looking beyond how quickly we produce code (_"The Machinery 
 
 **Spike to validate assumptions. Stabilize what brings real value.** And repeat.
 
-Next time you start a new feature, try this with your team:
+Next time you are working on a product feature, try this with your team:
 
-1. **Name the mode** you are in: spike or stabilize.
-2. If it is a spike, **write down the assumption** it tests, and how you will know whether it holds.
-3. When the feedback comes in, **decide together**: stabilize it, change it, or discard it.
+1. **Name the mode** you are in: Are you in spike or stabilize?
+2. If it is a spike, **what is the assumption** is it testing? How much work you want to put in before releasing? Why?
+3. Once the feedback comes in, **decide together**: stabilize it? Change it? Or drop it. Reflect on: How long did it take to get the feedback? What have you learned?
 
 ## References
 
