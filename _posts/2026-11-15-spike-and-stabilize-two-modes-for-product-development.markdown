@@ -86,7 +86,7 @@ I find it useful to make the two modes - or two hats - explicit, for example as 
 - **`/spike`**: optimize for discovery, experimentation, and learning. Explore the opportunities, challenge the assumptions, and build just enough to validate an idea.
 - **`/stabilize`**: optimize for reliability and long-term maintainability.
 
-It can be agentic, but it doesn't have to. Try with AI turned off first, enable AI later.
+It can be agentic, but it doesn't have to. Try with AI turned off first, enable it later.
 
 ## Wrapping up
 
