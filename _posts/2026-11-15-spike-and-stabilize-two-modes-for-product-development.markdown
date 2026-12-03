@@ -69,7 +69,7 @@ This doesn't mean releasing broken software! A small product can still be reliab
 
 We talk a lot about **AI-augmented engineering**. I think we should invest more in **AI-augmented product development**.
 
-In her book _[Continuous Discovery Habits](https://www.goodreads.com/en/book/show/58046715-continuous-discovery-habits)_, Teresa Torres describes product discovery as a habit: something the team does continuously as part of its regular workflow.
+In her book _[Continuous Discovery Habits](https://www.goodreads.com/en/book/show/58046715-continuous-discovery-habits)_, Teresa Torres describes product discovery as a habit: something the team does continuously as part of their regular workflow.
 
 The team invests time in exploring their Opportunity Solution Tree: a space where opportunities - customer needs, pain points and desires - are mapped out, along with potential solutions and the assumptions behind them. The next challenge is evaluating those assumptions and understanding how best to test them.
 
