@@ -10,7 +10,7 @@ summary: "We are often too invested in building things the right way instead of 
 
 <!--more-->
 
-It's a classic, we spend weeks designing a clean architecture, writing comprehensive documentation, and polishing every little detail, only to find out that nobody really needed what you have planned or built?
+It's a classic, we spend weeks designing a clean architecture, writing comprehensive documentation, and polishing every little detail, only to find out that nobody really needed what we have planned or built?
 
 **Building the right things** and **building them the right way** are two different matters. For some reason we tend to be too focused on the second one, before having answered the first.
 
