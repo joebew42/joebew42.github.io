@@ -3,18 +3,18 @@ layout: post
 title: "Spike and Stabilize: Two Modes for Product Development"
 date: 2026-11-15 9:00:00 +0100
 tag: product-engineering
-summary: "We can spend weeks building something nobody needs. This post explores Dan North's Spike and Stabilize as two modes for product development, one to learn what is worth building and one to make it long-term maintainable, and how AI can help us learn sooner."
+summary: "We are often too invested in building things the right way instead of understanding if they are the right things to build. In this post I am exploring an old idea from Dan North's Spike and Stabilize, as two modes for product development: one to learn what is worth building and one to make it long-term maintainable, and how AI can help us learn sooner."
 ---
 
-> We can spend weeks building something nobody needs. This post explores Dan North's Spike and Stabilize as two modes for product development, one to learn what is worth building and one to make it long-term maintainable, and how AI can help us learn sooner.
+> We are often too invested in building things the right way instead of understanding if they are the right things to build. In this post I am exploring an old idea from Dan North's Spike and Stabilize, as two modes for product development: one to learn what is worth building and one to make it long-term maintainable, and how AI can help us learn sooner.
 
 <!--more-->
 
-Have you ever spent weeks designing a clean architecture, writing comprehensive documentation, and polishing every little detail, only to find out that nobody really needed what you have planned or built?
+It's a classic, we spend weeks designing a clean architecture, writing comprehensive documentation, and polishing every little detail, only to find out that nobody really needed what you have planned or built?
 
 **Building the right things** and **building them the right way** are two different matters. For some reason we tend to be too focused on the second one, before having answered the first.
 
-What I am sharing in this post comes from my past work experiences. Nowadays I am still exploring, and this post is here to help me better organize my ideas, and to see how we can push them even further.
+What I am sharing in this post comes from my past work experiences, what I have observed, and why I do believe this could be a better approach to follow while developing new product ideas. I am still exploring, and this post is here to help me better organize my ideas, and to see how we can push them even further.
 
 ## Incomplete doesn't mean broken
 
